@@ -1,0 +1,33 @@
+{
+  "document": {
+    "type": "FRAME",
+    "name": "Hello",
+    "transform": { "x": 0, "y": 0 },
+    "size": { "x": 400, "y": 300 },
+    "fillPaints": [
+      { "type": "SOLID", "color": "#ffffff" }
+    ],
+    "children": [
+      {
+        "type": "RECTANGLE",
+        "name": "Box",
+        "transform": { "x": 50, "y": 60 },
+        "size": { "x": 100, "y": 80 },
+        "fillPaints": [
+          { "type": "SOLID", "color": "#ff5500" }
+        ]
+      },
+      {
+        "type": "RECTANGLE",
+        "name": "Outline",
+        "transform": { "x": 200, "y": 80 },
+        "size": { "x": 120, "y": 60 },
+        "fillPaints": [
+          { "type": "SOLID", "color": "#2288ff" }
+        ],
+        "cornerRadius": 12
+      }
+    ]
+  },
+  "blobs": []
+}

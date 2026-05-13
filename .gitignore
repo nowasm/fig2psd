@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.psd
+*.log
+.DS_Store
+coverage/
+.claude/
+# Test fonts fetched by `scripts/fetch-fonts.ts` — regenerable from
+# Google Fonts, no need to bloat the repo.
+test/figma/fonts/

@@ -1,0 +1,58 @@
+fig2psd is dual-licensed under the GNU Affero General Public License v3.0
+(AGPL-3.0) OR a commercial license.
+
+================================================================================
+Option 1 — Open-source license: AGPL-3.0-or-later
+================================================================================
+
+Copyright (c) 2025 @nowasm
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU Affero General Public License as published by the Free
+Software Foundation, either version 3 of the License, or (at your option) any
+later version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT
+ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS
+FOR A PARTICULAR PURPOSE. See the GNU Affero General Public License for more
+details.
+
+You should have received a copy of the GNU Affero General Public License
+along with this program. If not, see <https://www.gnu.org/licenses/agpl-3.0.html>.
+
+The full text of the AGPL-3.0 is included in this repository as LICENSE-AGPL.
+
+Key obligations of the AGPL (informal summary — the legal text governs):
+
+  * If you modify fig2psd, you must release your modifications under the
+    AGPL-3.0 as well.
+  * If you let third parties interact with fig2psd over a network (e.g. a
+    SaaS that uses fig2psd on the server), you must make the full
+    corresponding source code of your version available to those users.
+  * You must preserve copyright notices and this dual-license notice.
+
+================================================================================
+Option 2 — Commercial license
+================================================================================
+
+If the AGPL-3.0 obligations above are incompatible with your use case — for
+example you want to:
+
+  * embed fig2psd into a closed-source product;
+  * offer fig2psd-powered functionality as a hosted/SaaS service without
+    releasing your own source code;
+  * distribute fig2psd as part of a proprietary toolchain;
+
+then you must obtain a separate commercial license.
+
+To request a commercial license, contact:
+
+    john2017891@gmail.com
+
+The commercial license is granted on a per-customer basis and may include
+additional terms (support, warranty, indemnification, etc.) negotiated
+separately.
+
+================================================================================
+SPDX-License-Identifier: AGPL-3.0-or-later OR LicenseRef-fig2psd-Commercial
+================================================================================
