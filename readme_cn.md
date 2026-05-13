@@ -107,11 +107,11 @@ npm run build           # 输出 dist/
 ## Roadmap
 
 - [ ] 矢量 shape 层升级成 PSD shape layer（保留可编辑路径）
-- [ ] 文字升级成 PSD text layer（需要字体映射表）
-- [ ] 图片 fill 支持 FIT / TILE / CROP
+- [x] 文字升级成 PSD text layer（需要字体映射表）
+- [ ] 图片 fill 支持 FIT / TILE / CROP *（FIT 已完成；TILE / CROP 仍 fall back 到 FILL）*
 - [ ] Mask 节点 → PSD clipping mask
-- [ ] 旋转节点生成旋转后的栅格
-- [ ] Frame `clipsContent` → clipping
+- [x] 旋转节点生成旋转后的栅格
+- [x] Frame `clipsContent` → clipping
 
 ## 许可证
 

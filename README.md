@@ -109,11 +109,11 @@ The test fixture in `test/fixtures/hello-frame/` is a hand-written minimal `canv
 ## Roadmap
 
 - [ ] Promote vector shape layers to PSD shape layers (keep editable paths)
-- [ ] Promote text to PSD text layers (needs a font mapping table)
-- [ ] Support FIT / TILE / CROP for image fills
+- [x] Promote text to PSD text layers (needs a font mapping table)
+- [ ] Support FIT / TILE / CROP for image fills *(FIT done; TILE / CROP still fall back to FILL)*
 - [ ] Mask nodes → PSD clipping masks
-- [ ] Generate post-rotation rasters for rotated nodes
-- [ ] Frame `clipsContent` → clipping
+- [x] Generate post-rotation rasters for rotated nodes
+- [x] Frame `clipsContent` → clipping
 
 ## License
 
