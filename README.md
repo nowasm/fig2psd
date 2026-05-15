@@ -115,6 +115,17 @@ The test fixture in `test/fixtures/hello-frame/` is a hand-written minimal `canv
 - [x] Generate post-rotation rasters for rotated nodes
 - [x] Frame `clipsContent` → clipping
 
+## Claude Code plugin
+
+This repo also ships as a [Claude Code](https://code.claude.com/) plugin so Claude can drive the `.fig → .psd` workflow on your behalf. Install directly from this GitHub repo:
+
+```
+/plugin marketplace add nowasm/fig2psd
+/plugin install fig2psd@fig2psd
+```
+
+After install, just ask Claude things like "convert `design.fig` to PSD" — the bundled skill walks Claude through both `fig2json` and `fig2psd` automatically. The plugin assumes `fig2json` and `fig2psd` are already on your `PATH`.
+
 ## License
 
 fig2psd is **dual-licensed**: choose whichever fits your use case.

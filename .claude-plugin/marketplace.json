@@ -1,0 +1,24 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "fig2psd",
+  "description": "Figma → Photoshop conversion plugin for Claude Code.",
+  "owner": {
+    "name": "nowasm",
+    "email": "john2017891@gmail.com",
+    "url": "https://github.com/nowasm"
+  },
+  "plugins": [
+    {
+      "name": "fig2psd",
+      "description": "Skill and CLI for converting Figma .fig files into layered Photoshop .psd files via the fig2json → fig2psd pipeline.",
+      "author": {
+        "name": "nowasm",
+        "email": "john2017891@gmail.com",
+        "url": "https://github.com/nowasm"
+      },
+      "category": "design",
+      "source": ".",
+      "homepage": "https://github.com/nowasm/fig2psd"
+    }
+  ]
+}

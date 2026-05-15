@@ -1,0 +1,13 @@
+{
+  "name": "fig2psd",
+  "description": "Skill and CLI for converting Figma .fig files into layered Photoshop .psd files via the fig2json → fig2psd pipeline.",
+  "author": {
+    "name": "nowasm",
+    "email": "john2017891@gmail.com",
+    "url": "https://github.com/nowasm"
+  },
+  "homepage": "https://github.com/nowasm/fig2psd",
+  "repository": "https://github.com/nowasm/fig2psd",
+  "license": "AGPL-3.0-or-later OR LicenseRef-fig2psd-Commercial",
+  "keywords": ["figma", "photoshop", "psd", "fig2json", "design-to-psd", "export"]
+}
