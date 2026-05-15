@@ -7,6 +7,7 @@ import type {
   Paint,
   PathCommand,
   StyleEntry,
+  Transform,
 } from './types.js';
 
 /**
@@ -466,7 +467,7 @@ function applyInstanceScaleToClones(
   const sy = instH / masterH;
   if (sx === 1 && sy === 1) return;
   for (const c of cloned) {
-    const t = c.transform ?? {};
+    const t: Partial<Transform> = c.transform ?? {};
     const tx = t.x ?? 0;
     const ty = t.y ?? 0;
     const csx = t.scaleX ?? 1;
